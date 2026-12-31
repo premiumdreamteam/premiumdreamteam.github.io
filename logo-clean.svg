@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t"><title id="t">드림팀 자동차 대리운전 로고</title>
+<circle cx="256" cy="256" r="251" fill="#050505"/><circle cx="256" cy="256" r="240" fill="#ff7000"/>
+<path d="M113 318Q256 255 399 318" fill="none" stroke="#ffea00" stroke-width="15" stroke-linecap="round"/>
+<path d="M256 45v22 M219 57l10 17 M293 57l-10 17" fill="none" stroke="#ffe900" stroke-width="14" stroke-linecap="round"/>
+<path d="M113 261a143 143 0 1 1 286 0" fill="none" stroke="#080808" stroke-width="32"/>
+<path d="M127 176q-20-9-27 12-9 23 5 46 9 16 25 2 14-9 14-22 0-9-12-17z" fill="white" stroke="#080808" stroke-width="10"/>
+<path d="M385 176q20-9 27 12 9 23-5 46-9 16-25 2-14-9-14-22 0-9 12-17z" fill="white" stroke="#080808" stroke-width="10"/>
+<path d="m112 190 24 15m-30 7 25 14m269-36-24 15m30 7-25 14" stroke="#080808" stroke-width="7" stroke-linecap="round"/>
+<path d="M139 217q116-42 234 0" fill="none" stroke="#080808" stroke-width="31" stroke-linecap="round"/>
+<path d="M152 267q17-45 45-65 12-9 34-9h50q22 0 34 9 28 20 45 65z" fill="#ff7100" stroke="#080808" stroke-width="12" stroke-linejoin="round"/>
+<path d="M197 213q8-11 30-11h58q22 0 30 11l22 34H175Z" fill="white" stroke="#080808" stroke-width="8"/>
+<path d="M160 262h192q17 0 17 20v33q0 19-19 19H162q-19 0-19-19v-33q0-20 17-20z" fill="#ff7100" stroke="#080808" stroke-width="11"/>
+<path d="M163 280 201 291q2 7-8 8h-31q-9 0-9-8 0-13 10-11zm186 0-38 11q-2 7 8 8h31q9 0 9-8 0-13-10-11z" fill="white"/>
+<path d="M225 282h62l-8 16h-46z" fill="#090909"/>
+<path d="M173 334v11m166-11v11" stroke="#090909" stroke-width="18"/>
+<text x="256" y="419" text-anchor="middle" font-family="NanumSquare, 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-weight="900" font-size="89" letter-spacing="-7" fill="#070707">드림팀</text>
+<path d="M127 441q129-33 258 0" stroke="white" stroke-width="7" fill="none" stroke-linecap="round"/>
+</svg>
